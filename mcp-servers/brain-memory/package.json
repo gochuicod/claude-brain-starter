@@ -1,0 +1,13 @@
+{
+  "name": "brain-memory-mcp",
+  "version": "1.0.0",
+  "description": "Claude Brain MCP — tool-based access to Obsidian vault memory. Portable starter kit version.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
